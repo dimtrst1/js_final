@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoVote</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>EcoVote</h1>
+
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="projects.html">Проекты</a>
+            <a href="statistics.html">Статистика</a>
+            <a href="about.html">О нас</a>
+            <a href="profile.html">Личный кабинет</a>
+            <a href="admin.html" id="adminLink" hidden>Админ-панель</a>
+
+            <button id="loginBtn">Войти</button>
+            <button id="registerBtn">Регистрация</button>
+            <span id="userName"></span>
+            <button id="logoutBtn" hidden>Выйти</button>
+        </nav>
+    </header>
+
+    <section id="loginSection" hidden>
+        <h2>Вход в аккаунт</h2>
+
+        <form id="loginForm">
+            <input type="email" id="loginEmail" placeholder="Email" required>
+
+            <input type="password" id="loginPassword" placeholder="Пароль" required>
+
+            <button type="submit">Войти</button>
+        </form>
+    </section>
+
+    <section id="registerSection" hidden>
+        <h2>Регистрация</h2>
+
+        <form id="registerForm">
+            <input type="text" id="registerName" placeholder="Имя" required>
+
+            <input type="email" id="registerEmail" placeholder="Email" required>
+
+            <input type="password" id="registerPassword" placeholder="Пароль" pattern=".{8,}" title="Минимум 8 символов"
+                required>
+
+            <button type="submit">Зарегистрироваться</button>
+        </form>
+    </section>
+
+    <main>
+        <section class="hero">
+            <h2>Будущее природы зависит от нас</h2>
+
+            <p>
+                Поддерживайте экологические инициативы
+                и меняйте мир к лучшему.
+            </p>
+
+            <a href="projects.html" class="hero-button">
+                Голосовать за проект
+            </a>
+        </section>
+
+        <section id="statistics">
+            <h2>EcoVote в цифрах</h2>
+
+            <p>Проектов: <span id="totalProjects">0</span></p>
+            <p>Пользователей: <span id="totalUsers">0</span></p>
+            <p>Голосов: <span id="totalVotes">0</span></p>
+        </section>
+
+        <section class="home-about">
+            <h2>Как работает EcoVote?</h2>
+
+            <div class="steps">
+
+                <div class="step">
+                    <h3>01</h3>
+                    <h4>Зарегистрируйтесь</h4>
+                    <p>Создайте свой аккаунт на платформе.</p>
+                </div>
+
+                <div class="step">
+                    <h3>02</h3>
+                    <h4>Выберите проект</h4>
+                    <p>Найдите экологическую инициативу.</p>
+                </div>
+
+                <div class="step">
+                    <h3>03</h3>
+                    <h4>Проголосуйте</h4>
+                    <p>Поддержите проект своим голосом.</p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>EcoVote © 2026</p>
+    </footer>
+
+</body>
+
+</html>

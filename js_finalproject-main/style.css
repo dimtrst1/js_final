@@ -1,0 +1,497 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f7f4;
+    color: #243b2e;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+button {
+    cursor: pointer;
+    font-size: 15px;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    background-color: #2e7d32;
+    color: white;
+}
+
+button:hover {
+    background-color: #1b5e20;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #153d2b;
+    color: white;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #a5d6a7;
+}
+
+.hero {
+    background-color: #e0eddf;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin: 0 0 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #52715b;
+}
+
+#projects {
+    padding: 40px 5%;
+}
+
+#projects h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+#projectList {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.project-card {
+    background-color: white;
+    width: 320px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.project-card h3 {
+    font-size: 22px;
+}
+
+.project-card p {
+    color: #52715b;
+    line-height: 1.5;
+}
+
+.project-card button {
+    width: 100%;
+}
+
+#statistics {
+    background-color: #e0eddf;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#statistics h2 {
+    font-size: 30px;
+}
+
+#statistics p {
+    display: inline-block;
+    margin: 15px 30px;
+    font-size: 20px;
+}
+
+#statistics span {
+    font-weight: bold;
+    color: #2e7d32;
+    font-size: 26px;
+}
+
+#loginSection,
+#registerSection {
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+#loginSection h2,
+#registerSection h2 {
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2e7d32;
+}
+
+footer {
+    background-color: #153d2b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background-color: #e0eddf;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: #2e7d32;
+    border-radius: 10px;
+}
+
+.project-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+button {
+    transition: background-color 0.3s;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .hero {
+        padding: 50px 20px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .project-card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    #statistics p {
+        display: block;
+        margin: 20px 0;
+    }
+
+    #loginSection,
+    #registerSection {
+        margin: 20px;
+    }
+}
+
+#results {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+#results h2 {
+    text-align: center;
+    font-size: 30px;
+}
+
+.result-card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.result-card h3 {
+    margin-top: 0;
+}
+
+.result-card .progress-bar {
+    height: 15px;
+    margin-bottom: 0;
+}
+
+#profile {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+#profile h2 {
+    text-align: center;
+    font-size: 30px;
+}
+
+#profileInfo {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+#profileInfo p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+#cancelVoteBtn {
+    background-color: #c62828;
+}
+
+#cancelVoteBtn:hover {
+    background-color: #8e0000;
+}
+
+#about {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+#about h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 40px;
+}
+
+#about p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.about-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.about-card {
+    width: 300px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.about-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+#about li {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.about-button {
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    padding: 15px 25px;
+    background-color: #2e7d32;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.about-button:hover {
+    background-color: #1b5e20;
+}
+
+#admin {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+#admin h2 {
+    text-align: center;
+    font-size: 30px;
+}
+
+#addProjectForm {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+#accessDenied {
+    text-align: center;
+    color: #c62828;
+    font-size: 20px;
+}
+
+.admin-project-card {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.delete-btn {
+    background-color: #c62828;
+}
+
+.delete-btn:hover {
+    background-color: #8e0000;
+}
+
+.edit-btn {
+    background-color: #1565c0;
+    margin-right: 10px;
+}
+
+.edit-btn:hover {
+    background-color: #0d47a1;
+}
+
+.hero {
+    min-height: 500px;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.55)
+    ), url("images/natural.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+}
+
+.hero p {
+    color: white;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 15px 30px;
+    margin-top: 20px;
+    background-color: #2e7d32;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.hero-button:hover {
+    background-color: #1b5e20;
+}
+
+.home-about {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.step {
+    background-color: white;
+    width: 300px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.step h3 {
+    color: #2e7d32;
+    font-size: 40px;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}

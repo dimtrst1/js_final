@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoVote Admin</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>EcoVote Admin</h1>
+
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="projects.html">Проекты</a>
+            <a href="statistics.html">Статистика</a>
+            <a href="profile.html">Личный кабинет</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="admin">
+            <h2>Панель администратора</h2>
+
+            <p id="accessDenied" hidden>
+                У вас нет доступа к этой странице
+            </p>
+
+            <div id="adminContent" hidden>
+                <h3>Добавить проект</h3>
+
+                <form id="addProjectForm">
+                    <input type="text" id="projectTitle" placeholder="Название проекта" required>
+
+                    <input type="text" id="projectDescription" placeholder="Описание проекта" required>
+
+                    <input type="text" id="projectImage" placeholder="Путь к изображению" required>
+
+                    <input type="text" id="projectCategory" placeholder="Категория" required>
+
+                    <button type="submit">Добавить проект</button>
+                </form>
+
+                <h3>Управление проектами</h3>
+
+                <div id="adminProjectList"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>EcoVote © 2026</p>
+    </footer>
+</body>
+
+</html>
